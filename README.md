@@ -18,8 +18,8 @@ This project predicts whether a patient will be readmitted to hospital using dem
 6. **Feature Importance:** Analysed which factors drive readmission.
 
 
-| Threshold Tuned Random Forest (Threshold 0.25) | 0.76 | 0.29 | 0.40 | 42 |
-|
+
+
 
 ## Tools Used
 - Python, Pandas, Scikit-learn, Matplotlib
